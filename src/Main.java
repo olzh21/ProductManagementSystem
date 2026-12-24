@@ -10,9 +10,9 @@ public class Main {
         products[1] = new Product("Ball", "Sport", 10000);
 
         products[2] = new Product();
-        products[2].setName("Mouse");
+        products[2].setName("Headset");
         products[2].setCategory("Electronics");
-        products[2].setPrice(450000);
+        products[2].setPrice(45000);
 
         products[3] = new Product("Rubics Cube", "Games", 10000);
         products[4] = new Product("Keyboard", "Electronics", 15000);
